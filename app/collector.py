@@ -7,6 +7,8 @@ from datetime import datetime, timezone
 import requests
 import psycopg2
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
 
 DATABASE_URL = os.getenv("DATABASE_URL")
